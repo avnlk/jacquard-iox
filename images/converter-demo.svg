@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="t d" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="t">Jacquard as a protocol converter</title>
+<desc id="d">Gate-level simulation of the final netlist: a UART signal enters pin ui[3]; engine 0 receives it, the FIFO router passes each byte to engine 1, which sends it out as SPI on uio[2] (SCK) and uio[0] (MOSI). The host is idle. The first three bytes are shown.</desc>
+<style>
+  .bg{fill:#fcfcfb} .ink{fill:#0b0b0b} .ink2{fill:#52514e} .grid{stroke:#e4e3de}
+  .chip{fill:#f1f0ec;stroke:#c9c8c2} .guide{stroke:#9a9993}
+  .uart{stroke:#2a78d6} .sck{stroke:#eb6834} .mosi{stroke:#1baf7a}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#1a1a19} .ink{fill:#ffffff} .ink2{fill:#c3c2b7} .grid{stroke:#2e2e2c}
+    .chip{fill:#242423;stroke:#44443f} .guide{stroke:#77766f}
+    .uart{stroke:#3987e5} .sck{stroke:#d95926} .mosi{stroke:#199e70}
+  }
+  .w{fill:none;stroke-width:2;stroke-linejoin:round} text{font-size:13px}
+</style>
+<rect class="bg" width="1000" height="420" rx="8"/>
+<text class="ink" x="20" y="32" style="font-size:17px;font-weight:600">UART in → Jacquard → SPI out</text>
+<text class="ink2" x="20" y="52">Gate-level simulation of the final netlist · host idle while it runs · first 3 bytes</text>
+<line class="grid" x1="178.0" y1="70" x2="178.0" y2="345" stroke-width="1"/>
+<text class="ink2" x="178.0" y="364" text-anchor="middle" style="font-size:11px">0 µs</text>
+<line class="grid" x1="248.6" y1="70" x2="248.6" y2="345" stroke-width="1"/>
+<text class="ink2" x="248.6" y="364" text-anchor="middle" style="font-size:11px">2 µs</text>
+<line class="grid" x1="319.2" y1="70" x2="319.2" y2="345" stroke-width="1"/>
+<text class="ink2" x="319.2" y="364" text-anchor="middle" style="font-size:11px">4 µs</text>
+<line class="grid" x1="389.9" y1="70" x2="389.9" y2="345" stroke-width="1"/>
+<text class="ink2" x="389.9" y="364" text-anchor="middle" style="font-size:11px">6 µs</text>
+<line class="grid" x1="460.5" y1="70" x2="460.5" y2="345" stroke-width="1"/>
+<text class="ink2" x="460.5" y="364" text-anchor="middle" style="font-size:11px">8 µs</text>
+<line class="grid" x1="531.1" y1="70" x2="531.1" y2="345" stroke-width="1"/>
+<text class="ink2" x="531.1" y="364" text-anchor="middle" style="font-size:11px">10 µs</text>
+<line class="grid" x1="601.7" y1="70" x2="601.7" y2="345" stroke-width="1"/>
+<text class="ink2" x="601.7" y="364" text-anchor="middle" style="font-size:11px">12 µs</text>
+<line class="grid" x1="672.3" y1="70" x2="672.3" y2="345" stroke-width="1"/>
+<text class="ink2" x="672.3" y="364" text-anchor="middle" style="font-size:11px">14 µs</text>
+<line class="grid" x1="743.0" y1="70" x2="743.0" y2="345" stroke-width="1"/>
+<text class="ink2" x="743.0" y="364" text-anchor="middle" style="font-size:11px">16 µs</text>
+<line class="grid" x1="813.6" y1="70" x2="813.6" y2="345" stroke-width="1"/>
+<text class="ink2" x="813.6" y="364" text-anchor="middle" style="font-size:11px">18 µs</text>
+<line class="grid" x1="884.2" y1="70" x2="884.2" y2="345" stroke-width="1"/>
+<text class="ink2" x="884.2" y="364" text-anchor="middle" style="font-size:11px">20 µs</text>
+<line class="grid" x1="954.8" y1="70" x2="954.8" y2="345" stroke-width="1"/>
+<text class="ink2" x="954.8" y="364" text-anchor="middle" style="font-size:11px">22 µs</text>
+<text class="ink" x="20" y="98" style="font-weight:600">UART in</text>
+<text class="ink2" x="20" y="114" style="font-size:11px">pin ui[3] · 1.67 Mbaud</text>
+<path class="w uart" d="M178.0,82.0 L213.3,82.0 L213.3,104.0 L255.7,104.0 L255.7,82.0 L276.9,82.0 L276.9,104.0 L298.1,104.0 L298.1,82.0 L319.2,82.0 L319.2,104.0 L361.6,104.0 L361.6,82.0 L382.8,82.0 L382.8,104.0 L404.0,104.0 L404.0,82.0 L446.4,82.0 L446.4,104.0 L467.5,104.0 L467.5,82.0 L488.7,82.0 L488.7,104.0 L573.5,104.0 L573.5,82.0 L615.8,82.0 L615.8,104.0 L637.0,104.0 L637.0,82.0 L679.4,82.0 L679.4,104.0 L700.6,104.0 L700.6,82.0 L743.0,82.0 L743.0,104.0 L806.5,104.0 L806.5,82.0 L848.9,82.0 L848.9,104.0 L870.1,104.0 L870.1,82.0 L912.4,82.0 L912.4,104.0 L933.6,104.0 L933.6,82.0 L954.8,82.0 L954.8,104.0 L976.0,104.0"/>
+<text class="ink" x="319.2" y="74" text-anchor="middle">'J'</text>
+<text class="ink" x="552.3" y="74" text-anchor="middle">'a'</text>
+<text class="ink" x="785.3" y="74" text-anchor="middle">'c'</text>
+<rect class="chip" x="178" y="150" width="798" height="56" rx="6" stroke-width="1"/>
+<text class="ink" x="577.0" y="173" text-anchor="middle" style="font-weight:600">Jacquard: engine 0 (uart_rx) → FIFO router → engine 1 (spi_tx)</text>
+<text class="ink2" x="577.0" y="192" text-anchor="middle" style="font-size:12px">each byte is handed across in hardware; no host, no CPU</text>
+<line class="guide" x1="425.2" y1="110" x2="429.6" y2="234" stroke-width="1" stroke-dasharray="3 3"/>
+<line class="guide" x1="658.2" y1="110" x2="662.6" y2="234" stroke-width="1" stroke-dasharray="3 3"/>
+<line class="guide" x1="891.3" y1="110" x2="895.7" y2="234" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="ink" x="20" y="256" style="font-weight:600">SPI SCK</text>
+<text class="ink2" x="20" y="272" style="font-size:11px">pin uio[2]</text>
+<path class="w sck" d="M178.0,262.0 L429.6,262.0 L429.6,240.0 L433.1,240.0 L433.1,262.0 L436.6,262.0 L436.6,240.0 L440.2,240.0 L440.2,262.0 L443.7,262.0 L443.7,240.0 L447.2,240.0 L447.2,262.0 L450.8,262.0 L450.8,240.0 L454.3,240.0 L454.3,262.0 L457.8,262.0 L457.8,240.0 L461.4,240.0 L461.4,262.0 L464.9,262.0 L464.9,240.0 L468.4,240.0 L468.4,262.0 L472.0,262.0 L472.0,240.0 L475.5,240.0 L475.5,262.0 L479.0,262.0 L479.0,240.0 L482.5,240.0 L482.5,262.0 L662.6,262.0 L662.6,240.0 L666.2,240.0 L666.2,262.0 L669.7,262.0 L669.7,240.0 L673.2,240.0 L673.2,262.0 L676.8,262.0 L676.8,240.0 L680.3,240.0 L680.3,262.0 L683.8,262.0 L683.8,240.0 L687.3,240.0 L687.3,262.0 L690.9,262.0 L690.9,240.0 L694.4,240.0 L694.4,262.0 L697.9,262.0 L697.9,240.0 L701.5,240.0 L701.5,262.0 L705.0,262.0 L705.0,240.0 L708.5,240.0 L708.5,262.0 L712.1,262.0 L712.1,240.0 L715.6,240.0 L715.6,262.0 L895.7,262.0 L895.7,240.0 L899.2,240.0 L899.2,262.0 L902.7,262.0 L902.7,240.0 L906.3,240.0 L906.3,262.0 L909.8,262.0 L909.8,240.0 L913.3,240.0 L913.3,262.0 L916.9,262.0 L916.9,240.0 L920.4,240.0 L920.4,262.0 L923.9,262.0 L923.9,240.0 L927.4,240.0 L927.4,262.0 L931.0,262.0 L931.0,240.0 L934.5,240.0 L934.5,262.0 L938.0,262.0 L938.0,240.0 L941.6,240.0 L941.6,262.0 L945.1,262.0 L945.1,240.0 L948.6,240.0 L948.6,262.0 L976.0,262.0"/>
+<text class="ink" x="20" y="316" style="font-weight:600">SPI MOSI</text>
+<text class="ink2" x="20" y="332" style="font-size:11px">pin uio[0]</text>
+<path class="w mosi" d="M178.0,322.0 L433.1,322.0 L433.1,300.0 L440.2,300.0 L440.2,322.0 L454.3,322.0 L454.3,300.0 L461.4,300.0 L461.4,322.0 L468.4,322.0 L468.4,300.0 L475.5,300.0 L475.5,322.0 L666.2,322.0 L666.2,300.0 L680.3,300.0 L680.3,322.0 L708.5,322.0 L708.5,300.0 L892.1,300.0 L892.1,322.0 L899.2,322.0 L899.2,300.0 L913.3,300.0 L913.3,322.0 L934.5,322.0 L934.5,300.0 L976.0,300.0"/>
+<text class="ink" x="454.3" y="342" text-anchor="middle">'J'</text>
+<text class="ink" x="687.3" y="342" text-anchor="middle">'a'</text>
+<text class="ink" x="920.4" y="342" text-anchor="middle">'c'</text>
+<text class="ink2" x="20" y="400" style="font-size:12px">The full message "Jacquard: UART in, SPI out" (26 bytes) comes out unchanged. Source: test/test.py::test_uart_to_spi_converter; drawn by scripts/converter_demo_svg.py.</text>
+</svg>
